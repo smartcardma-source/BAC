@@ -591,6 +591,3 @@ def admin_redirect():
 def too_large(error):
     return "Maximum upload size is 5 MB.", 413
 
-
-if __name__ == "__main__":
-    app.run(debug=True)
